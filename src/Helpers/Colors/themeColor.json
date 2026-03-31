@@ -1,0 +1,48 @@
+{
+    "schemes": {
+        "light": {
+           "primary":"rgba(89, 150, 219, 1)",
+           "black":"rgba(0, 0, 0, 1)",
+           "white":"#FFFFFF",
+           "text":{
+            "black":"rgba(0, 0, 0, 1)",
+            "gray":"rgba(215, 215, 215, 1)",
+            "white":"#FFFFFF",
+            "darkGray":"rgba(166, 166, 166, 1)",
+            "blue":"rgba(89, 150, 219, 1)"
+           },
+           "button":{
+            "darkBlue":"rgba(0, 45, 97, 1)",
+            "gray":"rgba(239, 239, 239, 1)",
+            "white":"#FFFFFF",
+            "black":"#000",
+            "blue":"rgba(89, 150, 219, 1)"
+           },
+           "icon":{
+            "gray":"rgba(0, 0, 0, 0.26)",
+            "white":"#FFFFFF",
+            "black":"#000",
+            "blue":"rgba(89, 150, 219, 1)"
+           },
+           "cards":{
+            "backGray":"rgba(246, 246, 246, 1)"
+           },
+           "shadow":{
+            "black":"#000",
+                "blue":"rgba(89, 150, 219, 1)"
+           },
+           "border":{
+            "white":"#FFFFFF",
+            "gray":"rgba(229, 229, 229, 1)",
+          "blue":"rgba(89, 150, 219, 1)"
+           }
+        
+        },
+        "dark": {         
+            "heart": "#FF69B4",
+            "green": "#00E676",
+            "statusbarContent": "light-content",
+            "darkgreen": "#003D3D"
+        }
+    }
+}

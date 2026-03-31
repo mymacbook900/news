@@ -1,20 +1,34 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import * as React from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import { PaperProvider, ThemeProvider as StyledThemeProvider } from 'react-native-paper';
+import { ThemeContext, ThemeProvider } from './src/Helpers/Colors/useTheme';
+import { StatusBar } from 'react-native';
+import Toast from "react-native-toast-message";
+import StackNavigator from './src/Navigations/StackNavigator';
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+
+    <ThemeProvider>
+      <ThemedApp />
+    </ThemeProvider>
   );
 }
 
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
+const ThemedApp = () => {
+  const { theme } = React.useContext(ThemeContext);
+
+  return (
+    <>
+      <PaperProvider theme={theme}>
+        <StyledThemeProvider theme={theme}>
+          <NavigationContainer>
+            <StackNavigator />
+          </NavigationContainer>
+          <StatusBar />
+        </StyledThemeProvider>
+      </PaperProvider>
+      <Toast />
+    </>
+  );
+};
